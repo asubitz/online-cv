@@ -14,10 +14,10 @@ const tech = [
 
 // Excerpts, word for word, from the recommendations on LinkedIn. "print" marks the ones kept in the PDF.
 export const quotes = [
-  { who: "Bogdan Marian", date: "2021-01", text: "He proved without any doubt he can fulfill various responsibilities like: full stack software development, stream leading, client-facing, risk management and more - a lot more." },
+  { who: "Bogdan Marian", date: "2021-01", print: true, text: "He proved without any doubt he can fulfill various responsibilities like: full stack software development, stream leading, client-facing, risk management and more - a lot more." },
   { who: "Cristian Ioanin", date: "2022-02", print: true, text: "He is one to lead by example, while making sure his team is placed in a position to succeed." },
   { who: "Alexandru Marcu", date: "2023-08", text: "Adrian not only leads but also serves as a source of inspiration for those around him." },
-  { who: "Paul Harlen", date: "2023-09", print: true, text: "Adrian is easy to work with, highly professional, and carries a wealth of technical knowledge from which I learnt a lot." },
+  { who: "Paul Harlen", date: "2023-09", text: "Adrian is easy to work with, highly professional, and carries a wealth of technical knowledge from which I learnt a lot." },
   { who: "Alexandru Mocan", date: "2022-02", text: "Adrian has never been afraid to speak up when he saw an issue with the development direction or client requests." },
   { who: "Paul Sincai", date: "2022-02", text: "I often thought of Adrian as a professional I could always rely upon to get the job done." },
   { who: "Cristian Morar", date: "2021-11", text: "Bringing people together and creating a nice atmosphere in the team comes naturally to Adrian. The team will get things done and have fun doing it." },
