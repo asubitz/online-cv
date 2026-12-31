@@ -40,7 +40,7 @@ export const en = {
   now: "Present", more: "All recommendations on LinkedIn", quoteNote: "", online: "Online version",
   jobs: [
     { org: "The Access Group", current: true, roles: [
-      { role: "Senior Full Stack AI Engineer", from: "2026-05", text: "Workforce AI team. Helping business functions outside Product and Engineering turn AI capabilities into practical workflows, automations and internal tools." },
+      { role: "Senior Full Stack AI Engineer", from: "2026-05", text: "Building AI in the enterprise. Part of the Workforce AI team, I work with business functions outside Product and Engineering to turn AI capabilities into practical workflows, automations and internal tools." },
       { role: "Engineering Team Lead", from: "2025-03", to: "2026-05", text: "Led a team of engineers augmented by AI tools (Devin, Claude) building core platform functionality for Access Evo." },
     ] },
     { org: "Samplus Tech", current: true, roles: [
@@ -83,7 +83,7 @@ export const ro = {
   ],
   now: "Prezent", more: "Toate recomandările pe LinkedIn", quoteNote: "Citate în original, în engleză.", online: "Versiunea online",
   jobs: en.jobs.map((j, i) => ({ ...j, roles: j.roles.map((r, k) => ({ ...r, text: [
-    ["Echipa Workforce AI. Ajut departamentele din afara Product și Engineering să transforme capabilitățile AI în fluxuri de lucru, automatizări și instrumente interne.", "Am condus o echipă de ingineri asistați de AI (Devin, Claude) care a construit funcționalități de bază ale platformei Access Evo."],
+    ["Construiesc AI în enterprise. În echipa Workforce AI, lucrez cu departamentele din afara Product și Engineering ca să transform capabilitățile AI în fluxuri de lucru, automatizări și instrumente interne.", "Am condus o echipă de ingineri asistați de AI (Devin, Claude) care a construit funcționalități de bază ale platformei Access Evo."],
     ["Consultanță și dezvoltare software: full-stack, automatizare DevOps și soluții cloud pe Microsoft Azure."],
     ["Am îmbunătățit un sistem de Legal Case Management al unui furnizor britanic de software de business: autoscaling, stabilitate și documentație de onboarding.", "Am condus o aplicație web cu .NET 6, Angular 13 și SQL Server, instalată on-premise și în Azure. Am coordonat patru dezvoltatori și am răspuns de arhitectură.", "Team leader pentru o echipă de 20 de oameni (60 la vârf) pe o soluție cloud cu .NET, Angular și Azure SQL, cu Azure AD, Redis, App Service, Key Vault, Functions și Application Insights.", "Livrare cap-coadă, estimări de efort și coordonare tehnică a echipei care răspundea de un subsistem."],
     ["Am contribuit la două dintre produsele principale ale companiei."],
